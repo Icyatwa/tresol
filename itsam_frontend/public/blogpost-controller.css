@@ -1,0 +1,102 @@
+.blogpost {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+.blogpost-metadata{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    margin-bottom: 100px;
+    background-color: rgba(0, 0, 0, 0.877);
+}
+.blogpost-metadata-wrapper{
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    color: white;
+    height: 100%;
+    width: 50%;
+    padding-left: 50px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.95) 50%,rgba(0, 0, 0, 0.7) 80%,rgba(0, 0, 0, 0.5) 90% ,rgba(0, 0, 0, 0.0) 100%);
+}
+.blogpost-metadata-data{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+.author-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    color: white;
+    gap: 10px;
+    text-decoration: none;
+}
+.author-info-image-wrapper{
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.author-info-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.blogpost-title{
+    font-weight: 500;
+}
+.blogpost-image{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    overflow: hidden;
+}
+.blogpost-image > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.blogpost-content{
+    width: 100%;
+    padding-left: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 30px;
+}
+
+.blog-link {
+    font-style: italic;
+    font-weight: 600;
+}
+
+@media screen and (max-width:1080px) {
+
+}
+@media screen and (max-width:680px) {
+
+}
+@media screen and (max-width:450px) {
+
+}

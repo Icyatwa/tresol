@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  position: relative;
+  padding: 200px 40%;
+  gap: 30px;
+}
+
+span{
+  align-self: flex-start;
+}
+
+.order_code{
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 3px solid rgba(124, 124, 124, 0.712);
+}
+
+.order_code:hover{
+  outline: 3px solid rgb(39, 39, 39);
+  outline-offset: 5px;
+}
+
+#paypal-button-container{
+  width: 100%;
+}
+

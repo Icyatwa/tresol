@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css">
+    <title>ITSAM Checkout</title>
+    <script src="https://www.paypal.com/sdk/js?components=buttons,card-fields&client-id=ATTXqTiX3AKt6mIi3DTlJEBqt5nZoG_0c5oGZoBNsijWLVpOqEzLGZS2QU8w4Nr4zorwNCfpQtsfcmib"></script>
+  </head>
+  <body>
+    <span>order code</span>
+    <input type="text" required class="order_code" />
+    <div id="paypal-button-container"></div>
+    <p id="result-message"></p>
+    <span>if you are bothered with anything, call us for help!</span>
+    
+    <!-- Initialize the JS-SDK -->
+    <!-- <script
+      src="https://www.paypal.com/sdk/js?client-id=ASA6Wr0ChOiqoVVUOuRvYR_fpbng9xOToMq901mKNEBZusZ_CTfb9FFauln0YBEUjh3g94qkp7VmmnJ&buyer- 
+      country=US&currency=USD&components=buttons&enable-funding=venmo"
+      data-sdk-integration-source="developer-studio"
+    ></script> -->
+    <script src="app.js"></script>
+    
+  </body>
+</html>
+

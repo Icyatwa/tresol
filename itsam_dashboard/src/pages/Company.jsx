@@ -1,0 +1,59 @@
+import { useState, useEffect } from "react"
+import { Link, useNavigate, useParams } from "react-router-dom"
+import axios from "axios"
+import { FaTrash } from "react-icons/fa6";
+import { loggedInAtom } from "../App";
+
+const Company = () => {
+    const [loading,setLoading] = useState(false)
+    const [companyData,setCompanyData] = useState({})
+    const [error,setError] = useState("")
+  const {companyid} = useParams()
+  const [loggedIn] = useAtom(loggedInAtom)
+
+  const navigator = useNavigate()
+  
+
+  const getCompany = async () => {
+    try {
+      setLoading(true)
+      const apiKey = "dGVzdGluZ2FwaWtleXRvdXNl";
+      const header = { apiKey: apiKey };
+      const response = await axios.get(`https://itsam-backend.onrender.com/companies/${companyid}`, {
+        headers: header,
+      });
+      setCompanyData(response.data.data)
+      setLoading(false)
+    } catch (err) {
+      setError("failed to get products")
+      setLoading(false)
+      console.log(err);
+    }
+  };
+
+  useEffect(()=>{
+    if(!loggedIn){
+      return navigator("/login")
+    }
+    getCompany()
+  },[])
+
+    return (
+        <div className="w-full h-[85%] flex-shrink-0 overflow-y-scroll flex flex-col justify-start items-start gap-2">
+          <span className="text-[rgb(0,0,30)]">company name</span>
+            <div className="w-full p-2 bg-gray-100 flex flex-col justify-start items-start rounded-md">
+                <span className="text-[rgb(0,0,30)]">{companyData.name}</span>
+            </div>
+            <span className="text-[rgb(0,0,30)]">company logo</span>
+            <div className="w-[200px] h-[200px] rounded-[200px] flex-shrink-0 overflow-hidden p-2 bg-gray-100 flex flex-col justify-start items-start">
+                <img className="text-[rgb(0,0,30)] w-full h-full" src={companyData.imageurl} />
+            </div>
+            <Link to={`./../delete/${companyid}`} className="p-3 bg-red-400 text-[rgb(0,0,30)] flex flex-row justify-center items-center gap-2 rounded-md mt-4"><FaTrash /><span>delete</span></Link>
+
+            {loading && <div className="my-5 animate-spin border-4 border-[rgb(0,0,30)] border-b-gray-50 w-8 h-8 rounded-[32px]"></div>}
+            {error && <span>{error}</span>}
+        </div>
+    )
+}
+
+export default Company

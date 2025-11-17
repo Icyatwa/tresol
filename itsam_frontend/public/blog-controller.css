@@ -1,0 +1,65 @@
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 5%;
+    padding-top: 20%;
+    gap: 100px;
+}
+.blog-header{
+    color: rgb(0,0,30);
+}
+
+.blogs-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    width: 50%;
+    gap: 30px;
+}
+
+.aritcle{
+    background-color: rgb(0,0,30);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+    width: 100%;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.aritcle-title{
+    color: white;
+}
+
+.aritcle-meta-data{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    gap: 30px;
+}
+
+@media screen and (max-width:1080px) {
+    .blogs-wrapper{
+        width: 50%;
+    }
+}
+@media screen and (max-width:680px) {
+    .blogs-wrapper{
+        width: 100%;
+    }
+}
+@media screen and (max-width:450px) {
+    .blogs-wrapper{
+        width: 100%;
+    }
+}
